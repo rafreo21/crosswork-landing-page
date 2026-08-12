@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CrossWork — Variation B (horizontal hero)</title>
+  <meta name="description" content="CrossWork landing — variation B: the hero itself is a pinned horizontal-scroll sequence, with the weft thread weaving across as you scroll." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Instrument+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__mark">
+      <span class="loader__word" data-word="Cross">Cross</span><span class="loader__word loader__word--accent" data-word="Work">Work</span>
+    </div>
+    <div class="loader__bar"><span class="loader__fill" id="loaderFill"></span></div>
+    <div class="loader__percent" id="loaderPercent">0%</div>
+  </div>
+
+  <div class="veil" id="veil" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <a href="#top" class="header__logo" data-cursor="Top"><span class="logo">Cross<span class="logo__accent">Work</span></span></a>
+    <nav class="header__nav" aria-label="Primary">
+      <a href="#how" class="header__link">How it works</a>
+      <a href="#crews" class="header__link">Crews</a>
+      <a href="#proof" class="header__link">Proof</a>
+    </nav>
+    <a href="#start" class="btn btn--pill" data-cursor="Let's talk">Start a project</a>
+  </header>
+
+  <div id="smooth-wrapper">
+  <div id="smooth-content">
+  <main id="top">
+
+    <!-- ---------- HORIZONTAL HERO ---------- -->
+    <section class="hhero" id="hhero" aria-label="Intro">
+      <div class="hhero__grid" aria-hidden="true"></div>
+      <div class="hhero__warp" aria-hidden="true"></div>
+      <div class="hhero__weft" aria-hidden="true"></div>
+
+      <div class="hhero__track" id="hheroTrack">
+
+        <div class="hhero__panel hhero__panel--title">
+          <p class="eyebrow mono">[ Cross-functional crews on demand ]</p>
+          <h1 class="hhero__title">
+            <span class="line">Cross-functional</span>
+            <span class="line">teams, <em>woven</em></span>
+            <span class="line">together.</span>
+          </h1>
+        </div>
+
+        <div class="hhero__panel hhero__panel--lede">
+          <p class="hhero__big">Hiring a team takes months. Agencies hand you strangers. We hand you <em>one crew</em> that has already shipped together — briefed and moving on day one.</p>
+        </div>
+
+        <div class="hhero__panel hhero__panel--disc">
+          <p class="hhero__kicker mono">Woven from</p>
+          <ul class="hhero__disc">
+            <li><span class="n">01</span> Product Design</li>
+            <li><span class="n">02</span> Engineering</li>
+            <li><span class="n">03</span> Brand &amp; Motion</li>
+            <li><span class="n">04</span> Growth</li>
+            <li><span class="n">05</span> AI / ML</li>
+          </ul>
+        </div>
+
+        <div class="hhero__panel hhero__panel--media">
+          <figure class="hhero__media">
+            <img src="assets/crew-placeholder.svg" alt="A CrossWork crew mid-project" class="hhero__media-img" />
+            <figcaption class="hhero__media-cap"><span class="mono">Crew 04 — in flight</span></figcaption>
+          </figure>
+          <p class="hhero__media-note mono">Design → Engineering → Ship, one thread.</p>
+        </div>
+
+        <div class="hhero__panel hhero__panel--mosaic">
+          <p class="hhero__kicker mono">One crew, four disciplines</p>
+          <div class="mosaic">
+            <figure class="tile tile--ink" data-cursor="Design">
+              <svg class="tile__glyph" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="37" r="19"/><path d="M15 97c0-21 16-33 35-33s35 12 35 33"/></svg>
+              <figcaption><span class="tile__n mono">01</span><span class="tile__role">Design</span></figcaption>
+            </figure>
+            <figure class="tile tile--paper" data-cursor="Engineering">
+              <svg class="tile__glyph" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="37" r="19"/><path d="M15 97c0-21 16-33 35-33s35 12 35 33"/></svg>
+              <figcaption><span class="tile__n mono">02</span><span class="tile__role">Engineering</span></figcaption>
+            </figure>
+            <figure class="tile tile--warp" data-cursor="Brand">
+              <svg class="tile__glyph" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="37" r="19"/><path d="M15 97c0-21 16-33 35-33s35 12 35 33"/></svg>
+              <figcaption><span class="tile__n mono">03</span><span class="tile__role">Brand</span></figcaption>
+            </figure>
+            <figure class="tile tile--paper" data-cursor="Growth">
+              <svg class="tile__glyph" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="37" r="19"/><path d="M15 97c0-21 16-33 35-33s35 12 35 33"/></svg>
+              <figcaption><span class="tile__n mono">04</span><span class="tile__role">Growth</span></figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="hhero__panel hhero__panel--cta">
+          <h2 class="hhero__cta-title">Build your <em>crew</em>.</h2>
+          <a href="#start" class="btn btn--big" data-cursor="Let's go"><span>Start a project</span>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+      </div>
+
+      <div class="hhero__progress" aria-hidden="true"><span id="hheroBar"></span></div>
+      <p class="hhero__scrollhint mono"><span class="a">→</span> Scroll to weave</p>
+    </section>
+
+    <!-- ---------- STATEMENT ---------- -->
+    <section class="statement" id="statement">
+      <p class="statement__eyebrow mono">01 — The idea</p>
+      <p class="statement__body" data-reveal="scrub">
+        CrossWork keeps a bench of people who have already shipped together, then hands you the exact crew your project needs — briefed, aligned, and moving on day one.
+      </p>
+    </section>
+
+    <!-- ---------- HOW IT WORKS ---------- -->
+    <section class="how" id="how">
+      <header class="section-head">
+        <p class="eyebrow mono" data-reveal="fade">[ How it works ]</p>
+        <h2 class="section-title" data-reveal="chars"><span class="line">Three moves</span><span class="line">to a full team.</span></h2>
+      </header>
+      <ol class="steps">
+        <li class="step" data-reveal="step"><span class="step__num mono">01</span><h3 class="step__title">Brief</h3><p class="step__text">Tell us the outcome, the timeline, and the stack. A 30-minute call is enough.</p></li>
+        <li class="step" data-reveal="step"><span class="step__num mono">02</span><h3 class="step__title">Crew</h3><p class="step__text">We weave a crew from people who have shipped together before — no bench-warmers.</p></li>
+        <li class="step" data-reveal="step"><span class="step__num mono">03</span><h3 class="step__title">Ship</h3><p class="step__text">They start inside your tools within the week and hand off clean.</p></li>
+      </ol>
+    </section>
+
+    <!-- ---------- MARQUEE ---------- -->
+    <section class="marquee-wrap" aria-label="Disciplines">
+      <div class="marquee" id="marquee">
+        <div class="marquee__row">
+          <span>Product Design</span><span class="dot">✷</span><span>Frontend</span><span class="dot">✷</span><span>Backend</span><span class="dot">✷</span><span>Brand</span><span class="dot">✷</span><span>Motion</span><span class="dot">✷</span><span>Growth</span><span class="dot">✷</span><span>Research</span><span class="dot">✷</span><span>AI / ML</span><span class="dot">✷</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- CREWS (vertical grid — contrast with horizontal hero) ---------- -->
+    <section class="crews" id="crews">
+      <header class="section-head">
+        <p class="eyebrow mono" data-reveal="fade">[ Recent crews ]</p>
+        <h2 class="section-title" data-reveal="chars"><span class="line">Threads that</span><span class="line">shipped.</span></h2>
+      </header>
+      <div class="crew-grid">
+        <a class="crew" href="#" data-cursor="View" data-reveal="step"><div class="crew__meta"><span class="mono">01</span><span class="mono">6 weeks</span></div><h3 class="crew__title">Rebuilt a fintech onboarding, cut drop-off 41%</h3><p class="crew__disc">Design · Frontend · Research</p></a>
+        <a class="crew" href="#" data-cursor="View" data-reveal="step"><div class="crew__meta"><span class="mono">02</span><span class="mono">9 weeks</span></div><h3 class="crew__title">Shipped a marketplace MVP from zero to launch</h3><p class="crew__disc">Backend · Frontend · Brand</p></a>
+        <a class="crew" href="#" data-cursor="View" data-reveal="step"><div class="crew__meta"><span class="mono">03</span><span class="mono">4 weeks</span></div><h3 class="crew__title">Reworked a growth funnel, doubled trial starts</h3><p class="crew__disc">Growth · Motion · Frontend</p></a>
+        <a class="crew" href="#" data-cursor="View" data-reveal="step"><div class="crew__meta"><span class="mono">04</span><span class="mono">12 weeks</span></div><h3 class="crew__title">Stood up an AI copilot inside a legacy CRM</h3><p class="crew__disc">AI/ML · Backend · Design</p></a>
+      </div>
+    </section>
+
+    <!-- ---------- PROOF ---------- -->
+    <section class="proof" id="proof">
+      <div class="proof__grid">
+        <div class="stat" data-reveal="step"><span class="stat__num" data-count="6">6</span><span class="stat__unit">days</span><p class="stat__label mono">Median time to a crew on your project</p></div>
+        <div class="stat" data-reveal="step"><span class="stat__num" data-count="240">240</span><span class="stat__unit">+</span><p class="stat__label mono">Specialists on the bench</p></div>
+        <div class="stat" data-reveal="step"><span class="stat__num" data-count="94">94</span><span class="stat__unit">%</span><p class="stat__label mono">Of crews are re-hired for a second project</p></div>
+      </div>
+    </section>
+
+    <!-- ---------- CTA ---------- -->
+    <section class="cta" id="start">
+      <svg class="weave weave--cta" id="weaveCta" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <div class="cta__inner">
+        <p class="eyebrow mono" data-reveal="fade">[ Start a project ]</p>
+        <h2 class="cta__title" data-reveal="chars"><span class="line">Let's weave</span><span class="line">your crew.</span></h2>
+        <a href="mailto:hello@crosswork.example" class="btn btn--big btn--invert" data-cursor="Say hello"><span>hello@crosswork.example</span>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ---------- FOOTER ---------- -->
+    <footer class="footer">
+      <div class="footer__logo logo">Cross<span class="logo__accent">Work</span></div>
+      <div class="footer__cols">
+        <a href="#how" class="header__link">How it works</a>
+        <a href="#crews" class="header__link">Crews</a>
+        <a href="#proof" class="header__link">Proof</a>
+        <a href="#start" class="header__link">Contact</a>
+      </div>
+      <p class="footer__fine mono">CrossWork © 2026 — variation B, horizontal hero. Placeholder content.</p>
+    </footer>
+
+  </main>
+  </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.3.1/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

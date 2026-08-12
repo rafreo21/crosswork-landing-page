@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CrossWork — Work happens where disciplines cross</title>
+  <meta name="description" content="CrossWork is a venture company connecting strategy, design, engineering and AI into one continuous system — growing through long-term partnerships, products and ventures." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/brand.css?v=sticky2" />
+</head>
+<body>
+
+  <!-- reusable brand symbol (the woven CrossWork cross) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="cwSymbol" viewBox="0 0 137 139">
+      <path d="M26.848 4.43848C22.2824 5.85872 17.9047 7.82634 13.8088 10.2982C14.5806 11.6325 18.9135 16.3889 20.1461 17.7913L32.6909 32.0398C38.6814 38.8206 46.6874 46.1502 44.2872 56.1219C43.7212 58.5731 42.4462 60.8036 40.6231 62.5354C37.7508 65.2553 29.5054 69.8552 25.7608 72.0926L0.000199757 87.5582C2.81427 93.7859 8.81822 101.816 13.0505 107.087C18.3118 103.655 24.0853 99.376 29.2482 95.7163L56.3152 76.5725C60.0755 73.9083 72.4346 64.6149 75.66 63.6112C76.9221 63.9112 78.4448 64.2543 79.3966 65.1545C82.4026 67.9974 85.4024 71.5591 88.1728 74.6622L106.343 94.9759L121.229 111.63C124.127 114.869 127.541 118.911 130.564 121.94C133.267 117.714 135.187 114.381 136.868 109.621C134.734 106.738 131.833 104.373 129.636 101.425C121.641 90.7011 104.663 79.5365 105.126 65.0697C105.284 60.1582 110.636 56.7628 114.043 54.0057C117.473 51.2299 120.985 48.4666 124.367 45.6474C121.898 42.3123 118.145 37.2521 115.172 34.5006C103.401 42.0631 92.1362 50.7756 80.3151 58.2823C75.5744 61.2926 71.041 54.3341 68.2358 51.1543L59.2747 41.0113L26.848 4.43848Z" fill="currentColor"/>
+      <path d="M77.8285 86.5981C74.9453 86.3162 71.166 86.4974 68.5801 87.9C62.6679 91.1056 56.9435 96.6644 51.6532 100.821C43.5465 107.189 35.3034 114.488 27.1542 120.62C33.7375 125.89 40.9024 130.389 48.508 134.03C51.2103 131.838 54.3957 128.454 57.0397 126.051C64.1152 119.62 71.1593 112.305 78.2694 105.977L79.7449 104.496C81.9136 107.426 86.1106 111.777 88.6312 114.728C95.372 122.617 102.65 130.393 109.294 138.348C113.489 136.959 119.963 132.679 123.288 129.787C114.258 118.761 103.721 108.377 94.6734 97.2952C90.0644 91.6491 85.1523 87.8933 77.8285 86.5981Z" fill="currentColor"/>
+      <path d="M49.0293 1.66167C45.3629 1.50978 41.7122 1.66256 38.0526 1.84196L56.6438 22.6414C62.5449 29.2515 68.3117 37.3603 77.2604 39.7657C83.4838 41.4384 86.2927 39.7914 91.4142 36.635C93.8117 35.1285 96.2332 33.6601 98.6773 32.2305L107.559 26.7804C105.244 24.6917 98.0393 18.7092 95.3478 17.6371C88.9983 20.718 82.4771 24.1835 76.1772 27.4242C70.3742 20.5308 63.9765 13.9685 58.0486 7.16523C56.5409 5.43384 54.7804 3.41566 53.1162 1.86366L49.0293 1.66167Z" fill="currentColor"/>
+    </symbol>
+  </svg>
+
+  <!-- PRELOADER -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <svg class="loader__symbol"><use href="#cwSymbol"/></svg>
+    <div class="loader__mark"><span class="loader__word" data-word="crosswork">crosswork</span></div>
+    <div class="loader__bar"><span class="loader__fill" id="loaderFill"></span></div>
+    <div class="loader__percent" id="loaderPercent">0%</div>
+  </div>
+
+  <div class="veil" id="veil" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <a href="#top" class="header__logo" data-cursor="Top" aria-label="CrossWork home">
+      <img src="assets/brand/crosswork.svg" alt="CrossWork" class="brand-logo" />
+    </a>
+    <nav class="header__nav" aria-label="Primary">
+      <a href="#manifesto" class="header__link">Manifesto</a>
+      <a href="#work" class="header__link">Work</a>
+      <a href="#ventures" class="header__link">Ventures</a>
+      <a href="#approach" class="header__link">Approach</a>
+    </nav>
+    <a href="#start" class="btn btn--pill" data-cursor="Let's talk">Start a partnership</a>
+  </header>
+
+  <div id="smooth-wrapper">
+  <div id="smooth-content">
+  <main id="top">
+
+    <!-- ---------- HORIZONTAL HERO ---------- -->
+    <section class="hhero" id="hero" aria-label="Intro">
+     <div class="hhero__stage">
+      <div class="hhero__grid" aria-hidden="true"></div>
+      <div class="hhero__warp" aria-hidden="true"></div>
+      <div class="hhero__weft" aria-hidden="true"></div>
+
+      <div class="hhero__track" id="hheroTrack">
+
+        <div class="hhero__panel hhero__panel--title">
+          <p class="eyebrow">Venture company · Studio · Labs · Capital</p>
+          <h1 class="hhero__title">
+            <span class="line">Work happens</span>
+            <span class="line">where disciplines</span>
+            <span class="line"><span class="x">cross</span>.</span>
+          </h1>
+        </div>
+
+        <div class="hhero__panel hhero__panel--lede">
+          <p class="hhero__big">Not a traditional agency. A <b>venture company</b> that connects strategy, design, engineering and <i>AI</i> into one continuous system.</p>
+        </div>
+
+        <div class="hhero__panel hhero__panel--lede">
+          <p class="hhero__big">Where strategy meets design. Where engineering meets <i>empathy</i>. Where intelligence meets <b>simplicity</b>.</p>
+        </div>
+
+        <div class="hhero__panel hhero__panel--brand">
+          <svg class="hhero__brandmark" aria-hidden="true"><use href="#cwSymbol"/></svg>
+          <p class="hhero__brandline">Everything <em>connects</em>.</p>
+        </div>
+
+        <div class="hhero__panel hhero__panel--cta">
+          <h2 class="hhero__cta-title">Let's build<br>what's <em>next</em>.</h2>
+          <a href="#start" class="btn btn--big" data-cursor="Let's go"><span>Start a partnership</span>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+      </div>
+
+      <div class="hhero__progress" aria-hidden="true"><span id="hheroBar"></span></div>
+      <p class="hhero__scrollhint mono"><span class="a">→</span> Scroll to cross</p>
+     </div>
+    </section>
+
+    <!-- ---------- MANIFESTO ---------- -->
+    <section class="manifesto" id="manifesto">
+      <p class="manifesto__eyebrow mono">Manifesto</p>
+      <p class="manifesto__body" data-reveal="scrub">
+        We believe the best products are never finished — they evolve. Products are living systems. Partners over projects. Craft over trends. Progress compounds. We build for progress, not praise.
+      </p>
+    </section>
+
+    <!-- ---------- VENTURES / ARCHITECTURE ---------- -->
+    <section class="arch" id="ventures">
+      <header class="section-head">
+        <p class="eyebrow" data-reveal="fade">Brand architecture</p>
+        <h2 class="section-title" data-reveal="chars"><span class="line">One system,</span><span class="line">three ventures.</span></h2>
+      </header>
+      <div class="arch__grid">
+        <div class="arch__card arch__card--studio" data-cursor="Studio" data-reveal="fade">
+          <p class="arch__tag">CrossWork Studio</p>
+          <p class="arch__desc">Strategy, design and engineering, delivered as long-term partnerships rather than one-off projects.</p>
+          <div style="margin-top:auto"><div class="arch__rule"></div><h3 class="arch__name">Studio</h3></div>
+        </div>
+        <div class="arch__card arch__card--labs" data-cursor="Labs" data-reveal="fade">
+          <p class="arch__tag">CrossWork Labs</p>
+          <p class="arch__desc">Products, AI and R&amp;D — turning internal ideas and research into ventures that stand on their own.</p>
+          <div style="margin-top:auto"><div class="arch__rule"></div><h3 class="arch__name">Labs</h3></div>
+        </div>
+        <div class="arch__card arch__card--capital" data-cursor="Capital" data-reveal="fade">
+          <p class="arch__tag">CrossWork Capital</p>
+          <p class="arch__desc">Backing and building the businesses we believe in, with partners who share the long view.</p>
+          <div style="margin-top:auto"><div class="arch__rule"></div><h3 class="arch__name">Capital</h3></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- APPROACH ---------- -->
+    <section class="approach" id="approach">
+      <header class="section-head">
+        <p class="eyebrow" data-reveal="fade">How partnerships grow</p>
+        <h2 class="section-title" data-reveal="chars"><span class="line">Services become</span><span class="line">ventures.</span></h2>
+      </header>
+      <ol class="steps">
+        <li class="step" data-reveal="fade"><span class="step__num">01 — Services</span><h3 class="step__title">Start focused</h3><p class="step__text">We begin with a clear engagement — strategy, design or build — and prove the working relationship.</p></li>
+        <li class="step" data-reveal="fade"><span class="step__num">02 — Partnership</span><h3 class="step__title">Grow the system</h3><p class="step__text">Engagements compound into long-term partnerships, embedded in your product and your team.</p></li>
+        <li class="step" data-reveal="fade"><span class="step__num">03 — Ventures</span><h3 class="step__title">Build what's next</h3><p class="step__text">The strongest ideas become products and businesses we design, build and grow together.</p></li>
+      </ol>
+    </section>
+
+    <!-- ---------- WORK — pinned horizontal gallery ("Threads that shipped") ---------- -->
+    <section class="hscroll" id="work">
+     <div class="hscroll__stage">
+      <div class="hscroll__track" id="hTrack">
+
+        <div class="hpanel hpanel--intro">
+          <p class="eyebrow mono">Selected work</p>
+          <h2 class="hscroll__title">Threads that<br><em>shipped</em>.</h2>
+          <p class="hscroll__hint mono"><span class="hscroll__arrow">→</span> Scroll to explore</p>
+        </div>
+
+        <a class="hpanel crew" href="#" data-cursor="View">
+          <div class="crew__meta"><span class="mono">01 — Studio</span><span class="mono">6 weeks</span></div>
+          <h3 class="crew__title">Rebuilt a fintech onboarding, cut drop-off 41%</h3>
+          <p class="crew__disc">Strategy · Design · Frontend</p>
+        </a>
+        <a class="hpanel crew" href="#" data-cursor="View">
+          <div class="crew__meta"><span class="mono">02 — Labs</span><span class="mono">9 weeks</span></div>
+          <h3 class="crew__title">Shipped an AI copilot inside a legacy CRM</h3>
+          <p class="crew__disc">AI/ML · Backend · Design</p>
+        </a>
+
+        <div class="hpanel hpanel--media">
+          <figure class="hgmedia">
+            <img src="assets/brand/work-placeholder.svg" alt="A CrossWork project in progress" />
+            <figcaption>Studio — in flight</figcaption>
+          </figure>
+        </div>
+
+        <a class="hpanel crew" href="#" data-cursor="View">
+          <div class="crew__meta"><span class="mono">03 — Studio</span><span class="mono">12 weeks</span></div>
+          <h3 class="crew__title">Took a marketplace from zero to launch</h3>
+          <p class="crew__disc">Product · Engineering · Brand</p>
+        </a>
+
+        <div class="hpanel hpanel--mosaic">
+          <div class="mosaic">
+            <figure class="tile tile--ink" data-cursor="Strategy">
+              <svg class="tile__glyph" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="37" r="19"/><path d="M15 97c0-21 16-33 35-33s35 12 35 33"/></svg>
+              <figcaption><span class="tile__n">01</span><span class="tile__role">Strategy</span></figcaption>
+            </figure>
+            <figure class="tile tile--paper" data-cursor="Design">
+              <svg class="tile__glyph" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="37" r="19"/><path d="M15 97c0-21 16-33 35-33s35 12 35 33"/></svg>
+              <figcaption><span class="tile__n">02</span><span class="tile__role">Design</span></figcaption>
+            </figure>
+            <figure class="tile tile--blue" data-cursor="Engineering">
+              <svg class="tile__glyph" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="37" r="19"/><path d="M15 97c0-21 16-33 35-33s35 12 35 33"/></svg>
+              <figcaption><span class="tile__n">03</span><span class="tile__role">Engineering</span></figcaption>
+            </figure>
+            <figure class="tile tile--paper" data-cursor="AI">
+              <svg class="tile__glyph" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="37" r="19"/><path d="M15 97c0-21 16-33 35-33s35 12 35 33"/></svg>
+              <figcaption><span class="tile__n">04</span><span class="tile__role">AI</span></figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <a class="hpanel crew" href="#" data-cursor="View">
+          <div class="crew__meta"><span class="mono">04 — Capital</span><span class="mono">Ongoing</span></div>
+          <h3 class="crew__title">Backed and built a climate data venture</h3>
+          <p class="crew__disc">Venture · Growth · Systems</p>
+        </a>
+        <a class="hpanel crew" href="#" data-cursor="View">
+          <div class="crew__meta"><span class="mono">05 — Studio</span><span class="mono">7 weeks</span></div>
+          <h3 class="crew__title">Reworked a growth funnel, doubled trial starts</h3>
+          <p class="crew__disc">Growth · Motion · Frontend</p>
+        </a>
+
+        <div class="hpanel hpanel--cta">
+          <h3 class="hpanel__ctatext">Your idea<br>is next.</h3>
+          <a href="#start" class="btn btn--big btn--invert" data-cursor="Start"><span>Start a partnership</span>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+      </div>
+     </div>
+    </section>
+
+    <!-- ---------- CTA ---------- -->
+    <section class="cta" id="start">
+      <svg class="cta__symbol" aria-hidden="true"><use href="#cwSymbol"/></svg>
+      <div class="cta__inner">
+        <p class="eyebrow mono" data-reveal="fade">Start a partnership</p>
+        <h2 class="cta__title" data-reveal="chars"><span class="line">Let's build</span><span class="line">what's <span class="x2">next</span>.</span></h2>
+        <a href="mailto:hello@crosswork.co" class="btn btn--big btn--invert" data-cursor="Say hello">
+          <span>hello@crosswork.co</span>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ---------- FOOTER ---------- -->
+    <footer class="footer">
+      <div>
+        <img src="assets/brand/crosswork.svg" alt="CrossWork" class="brand-logo brand-logo--sm" />
+        <div class="footer__ventures"><span>Studio</span><span>Labs</span><span>Capital</span></div>
+      </div>
+      <div class="footer__cols">
+        <a href="#manifesto" class="header__link">Manifesto</a>
+        <a href="#work" class="header__link">Work</a>
+        <a href="#ventures" class="header__link">Ventures</a>
+        <a href="#start" class="header__link">Contact</a>
+      </div>
+      <p class="footer__fine">CrossWork © 2026 — Everything connects.</p>
+    </footer>
+
+  </main>
+  </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.3.1/dist/lenis.min.js"></script>
+  <script src="js/main.js?v=sticky1"></script>
+</body>
+</html>
